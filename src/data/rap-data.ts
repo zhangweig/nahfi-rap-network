@@ -7,6 +7,7 @@ import xlsxProvinces from './xlsx-province.json';
 import crewRelations from './crew-relations.json';
 import lateNodes from './late-nodes.json';
 import rosterAdditions from './roster-additions.json';
+import cnrapmapEnrich from './cnrapmap-enrich.json';
 import community from './community-approved.json';
 import sheetOverrides from './sheet-overrides.json';
 import {applyApproved, applyOverrides, type ApprovedFile, type OverrideFile} from './merge-approved';
@@ -28,6 +29,21 @@ const applyXlsxProvince = (node:ArtistNode):ArtistNode => {
     },
   };
 };
+/**
+ * 外部公开档案只给已有节点补「缺的别名」和「缺的头像直链」，
+ * 绝不覆盖本地头像、姓名、籍贯、分类和描述（这些仍以总表/人工编辑为准）。
+ */
+const cnrapmapPatches = new Map(cnrapmapEnrich.enrichments.map(item => [item.id, item]));
+const applyCnrapmapEnrich = (node:ArtistNode):ArtistNode => {
+  const patch = cnrapmapPatches.get(node.id);
+  if (!patch) return node;
+  return {
+    ...node,
+    aliases: [...new Set([...(node.aliases || []), ...(patch.aliases || [])])],
+    avatarUrl: node.avatarUrl || patch.avatarUrl || undefined,
+  };
+};
+
 const importedNodes:ArtistNode[] = catalog.artists as ArtistNode[];
 const baseIds = new Set([...seedNodes.map(node => node.id), ...importedNodes.map(node => node.id)]);
 const baseNodes:ArtistNode[] = [
@@ -45,7 +61,7 @@ const baseNodes:ArtistNode[] = [
   // Report-sourced or well-documented locations win over a bare 未标注 marker.
   const patch = reportOverrides[node.id];
   const withReport = patch && (node.city === '未标注' || patch.city !== undefined) ? {...node, ...patch} : node;
-  return applyXlsxProvince(withReport);
+  return applyCnrapmapEnrich(applyXlsxProvince(withReport));
 });
 
 // Preserve the original evidence records and merge their per-pair track references.
@@ -145,7 +161,7 @@ const addedArtists = rosterAdditions.artists as ArtistNode[];
 
 // 按省份名单是用户明确指定的口径，最后再叠一次，确保盖过旧的飞书人工编辑。
 export const nodes:ArtistNode[] = [
-  ...canon.nodes.map(applyXlsxProvince), ...lateArtists, ...lateGroups, ...addedArtists,
+  ...canon.nodes.map(applyXlsxProvince), ...lateArtists, ...lateGroups, ...addedArtists.map(applyCnrapmapEnrich),
 ];
 export const relations:Relationship[] = [
   ...canon.relations, ...(lateNodes.relations as Relationship[]), ...(rosterAdditions.relations as Relationship[]),

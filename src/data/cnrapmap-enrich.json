@@ -1,0 +1,291 @@
+{
+  "generatedFrom": "中文说唱地图公开档案对已有节点的补丁（2026-12-11）",
+  "note": "只补缺失的别名与头像直链，不改已有姓名/地区/分类/描述；本地头像图与已有直链优先。",
+  "enrichments": [
+    {
+      "id": "pending-182",
+      "name": "卢一",
+      "aliases": [
+        "Lu1",
+        "路壹",
+        "Lu1路壹"
+      ]
+    },
+    {
+      "id": "oneone",
+      "name": "oneone",
+      "avatarUrl": "https://p2.music.126.net/8-TosHmJCJOGrL4plEu6XA==/109951169496788289.jpg?param=300y300"
+    },
+    {
+      "id": "ash-1",
+      "name": "Ash-1",
+      "avatarUrl": "https://p2.music.126.net/JdzKZLUiIe9bGzYaKRtxtQ==/109951169996481374.jpg?param=300y300"
+    },
+    {
+      "id": "bsh-1",
+      "name": "bsh-1",
+      "avatarUrl": "https://p1.music.126.net/sXcbN0IF900_3DOtSzdnAw==/109951174108348710.jpg?param=300y300"
+    },
+    {
+      "id": "pending-204",
+      "name": "Adam Ocean 亚当魔星",
+      "aliases": [
+        "Adam Ocean",
+        "亚当魔星",
+        "AdamOcean"
+      ]
+    },
+    {
+      "id": "pending-170",
+      "name": "隐藏",
+      "avatarUrl": "https://p1.music.126.net/QyAEuSzTV9AtIKo8ZDutxQ==/109951167893536897.jpg?param=300y300"
+    },
+    {
+      "id": "skiondaroad",
+      "name": "SkiOnDaRoad",
+      "avatarUrl": "https://p1.music.126.net/I30TrEOgmBsJiiZfls1nrg==/109951172013228959.jpg?param=300y300"
+    },
+    {
+      "id": "pending-211",
+      "name": "周乘羽",
+      "aliases": [
+        "Jesse Margiela",
+        "杰西马吉拉"
+      ],
+      "avatarUrl": "https://p1.music.126.net/7HYUGjbQHQ__tzjh352bCg==/109951170063220002.jpg?param=300y300"
+    },
+    {
+      "id": "lvfugui",
+      "name": "吕富贵",
+      "avatarUrl": "https://p1.music.126.net/H8nPm8xrQQ3zNdE6WZZZnQ==/109951172555394362.jpg?param=300y300"
+    },
+    {
+      "id": "jiankunyoung",
+      "name": "建坤young",
+      "avatarUrl": "https://p1.music.126.net/VPx1l33WDisBeejsJSYlGg==/109951172355839879.jpg?param=300y300"
+    },
+    {
+      "id": "cashtrippy",
+      "name": "cashtrippy",
+      "avatarUrl": "https://p1.music.126.net/kL7d-0ehorNXgSa8tznQGg==/109951172338582374.jpg?param=300y300"
+    },
+    {
+      "id": "pending-209",
+      "name": "Akemen杀",
+      "aliases": [
+        "Akemen",
+        "阿卡门"
+      ],
+      "avatarUrl": "https://p1.music.126.net/qR_NN4qSC3oU47nuGHm2mw==/109951173684109398.jpg?param=300y300"
+    },
+    {
+      "id": "uzzy",
+      "name": "uzzy",
+      "avatarUrl": "https://p1.music.126.net/S8wLPRtqkCKHKxCaFiuuHQ==/109951172563300735.jpg?param=300y300"
+    },
+    {
+      "id": "lilasian",
+      "name": "lilasian",
+      "avatarUrl": "https://p2.music.126.net/X7u05eURHRUPDJ9Osf2TRQ==/109951172325962977.jpg?param=300y300"
+    },
+    {
+      "id": "pact",
+      "name": "派克特",
+      "aliases": [
+        "PACT",
+        "PACT派克特",
+        "PACT Pai ke te",
+        "派克特(PACT）"
+      ]
+    },
+    {
+      "id": "sasi",
+      "name": "SASIOVERLXRD",
+      "avatarUrl": "https://p1.music.126.net/VSWNU8cLz6arkK6L2Dh3HA==/109951173348504450.jpg?param=300y300"
+    },
+    {
+      "id": "babybako",
+      "name": "BaByBaKo",
+      "aliases": [
+        "Rich Nomadic",
+        "BaBy BaKo",
+        "BabyBako",
+        "ZhaCai榨菜"
+      ],
+      "avatarUrl": "https://p2.music.126.net/jU3qDkxdBLcgtClW26Rk4w==/109951174001499667.jpg?param=300y300"
+    },
+    {
+      "id": "pharaoh",
+      "name": "法老",
+      "aliases": [
+        "Pharaoh",
+        "鼠尾草"
+      ]
+    },
+    {
+      "id": "luoyan",
+      "name": "罗言",
+      "avatarUrl": "https://p1.music.126.net/ZrO8gJjxSmlmadJeRiqOPw==/109951172417958240.jpg?param=300y300"
+    },
+    {
+      "id": "lsgcsikoriot",
+      "name": "LSGCsikoriot",
+      "avatarUrl": "https://p2.music.126.net/gubm-zDHSIj4aZJwdqiNcQ==/109951171443067525.jpg?param=300y300"
+    },
+    {
+      "id": "pending-208",
+      "name": "africakid",
+      "avatarUrl": "https://p2.music.126.net/0z0QmsHXpkVdYOsoqd_sEQ==/109951173480066482.jpg?param=300y300"
+    },
+    {
+      "id": "daojiao",
+      "name": "刀脚",
+      "avatarUrl": "https://p2.music.126.net/1boUUGnDBkl8vc1Vk54Ohw==/109951173569640287.jpg?param=300y300"
+    },
+    {
+      "id": "apmozart",
+      "name": "apmozart",
+      "avatarUrl": "https://p2.music.126.net/_CHuFsMoIs71yRFI9OAiWw==/109951174066537676.jpg?param=300y300"
+    },
+    {
+      "id": "liuxuanting",
+      "name": "刘炫廷",
+      "aliases": [
+        "LAST KING"
+      ]
+    },
+    {
+      "id": "pending-138",
+      "name": "春艳",
+      "aliases": [
+        "春艷",
+        "Chunyan"
+      ]
+    },
+    {
+      "id": "muta",
+      "name": "大渊MUTA",
+      "aliases": [
+        "大淵MUTA",
+        "MUTA",
+        "大渊",
+        "大淵"
+      ]
+    },
+    {
+      "id": "pending-197",
+      "name": "高尔宣",
+      "aliases": [
+        "OSN",
+        "高尔宣 OSN",
+        "高爾宣",
+        "高尔宣OSN",
+        "高爾宣OSN"
+      ]
+    },
+    {
+      "id": "pending-034",
+      "name": "李英宏",
+      "aliases": [
+        "DJ Didilong",
+        "aka DJ Didilong"
+      ]
+    },
+    {
+      "id": "pending-196",
+      "name": "吕士轩",
+      "aliases": [
+        "Trout Fresh",
+        "吕士轩 Trout Fresh",
+        "呂士軒"
+      ]
+    },
+    {
+      "id": "kenzy",
+      "name": "小春Kenzy",
+      "aliases": [
+        "KENZY",
+        "小春",
+        "Kenzy"
+      ]
+    },
+    {
+      "id": "kumachan",
+      "name": "熊仔",
+      "aliases": [
+        "Kumachan",
+        "熊仔Kumachan"
+      ]
+    },
+    {
+      "id": "pending-031",
+      "name": "Leo王",
+      "aliases": [
+        "Leo Wang"
+      ]
+    },
+    {
+      "id": "pending-036",
+      "name": "MC仁",
+      "aliases": [
+        "MC Yan",
+        "陈广仁"
+      ]
+    },
+    {
+      "id": "pending-105",
+      "name": "肥宝",
+      "aliases": [
+        "Kid God"
+      ]
+    },
+    {
+      "id": "pending-176",
+      "name": "小老虎",
+      "aliases": [
+        "J-Fever"
+      ]
+    },
+    {
+      "id": "pending-200",
+      "name": "SIKY",
+      "aliases": [
+        "Siky Revange"
+      ]
+    },
+    {
+      "id": "pending-025",
+      "name": "Yamy郭颖",
+      "aliases": [
+        "Yamy",
+        "郭颖"
+      ]
+    },
+    {
+      "id": "pending-029",
+      "name": "周汤豪NICKTHEREAL",
+      "aliases": [
+        "周汤豪",
+        "周湯豪",
+        "NICKTHEREAL",
+        "Nick Chou"
+      ]
+    },
+    {
+      "id": "pending-095",
+      "name": "卓卓",
+      "aliases": [
+        "Double Zhuo",
+        "ZhuoZhuo"
+      ]
+    },
+    {
+      "id": "pending-201",
+      "name": "Vgooo",
+      "aliases": [
+        "Vgo"
+      ],
+      "avatarUrl": "https://p2.music.126.net/xrwlJg6NTTGPIJVfrq-ykQ==/109951170494562488.jpg?param=300y300"
+    }
+  ]
+}
